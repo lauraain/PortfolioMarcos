@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f4;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  background: #0f3d0f;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 1.2rem;
+}
+
+/* MENU */
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: white;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+}
+
+.hero-text h2 {
+  color: #0f3d0f;
+}
+
+.foto {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0f3d0f;
+}
+
+/* BOTÕES */
+.btn {
+  background: #0f3d0f;
+  color: white;
+  padding: 9px 10px;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.btn-outline {
+  border: 2px solid #0f3d0f;
+  padding: 10px 15px;
+  color: #0f3d0f;
+  text-decoration: none;
+}
+
+/* SEÇÕES */
+.section {
+  padding: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  border-left: 5px solid #0f3d0f;
+  margin-bottom: 15px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 5px;
+}
+
+.grid div {
+  background: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* CONTATO */
+.contact-card {
+  background: white;
+  padding: 30px 25px;
+  border-left: 5px solid #0f3d0f;
+  text-align: center;
+  max-width: 600px;
+  margin: 30px auto 80px auto; 
+
+.contact-card p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+#contato {
+  padding-bottom: 80px;
+}
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #0f3d0f;
+  color: white;
+  padding: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    background: #0f3d0f;
+    padding: 15px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+#cursos .card p {
+  margin: 6px 0;
+  padding-left: 10px;
+  border-left: 3px solid #0f3d0f;
+}
